@@ -4,7 +4,7 @@ Aplicação web desenvolvida como trabalho final da disciplina de Desenvolviment
 
 O sistema centraliza o registro e o controle de objetos esquecidos no campus, substituindo anotações manuais e separando claramente os itens que ainda aguardam o dono dos que já foram devolvidos, tudo dentro de uma área restrita protegida por Cookies.
 
-Equipe: Carlos Eduardo Silva Santana, Emanuelle Ferreira Castilho e Larissa Ribeiro da Silva
+Equipe: Carlos Eduardo Silva Santana, Emanuelle e Larissa
 
 🛠️ Tecnologias Utilizadas
 
